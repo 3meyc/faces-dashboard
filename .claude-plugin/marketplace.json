@@ -1,0 +1,6 @@
+{
+  "name": "faces-dashboard",
+  "owner": { "name": "3meyc" },
+  "description": "A dashboard pane for Claude Code",
+  "plugins": [{ "name": "faces-dashboard", "source": "./" }]
+}

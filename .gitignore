@@ -1,0 +1,5 @@
+# Written by the Claude Code engine when it loads the mod.
+.claude-plugin/types/
+# Machine-local settings, such as CLAUDE_CODE_PLUGIN_DIRS.
+.claude/settings.local.json
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "name": "faces-dashboard",
+  "version": "0.1.0",
+  "description": "A dashboard pane for Claude Code",
+  "author": { "name": "3meyc", "url": "https://github.com/3meyc" },
+  "license": "MIT",
+  "homepage": "https://github.com/3meyc/faces-dashboard#readme",
+  "repository": "https://github.com/3meyc/faces-dashboard",
+  "keywords": ["dashboard", "pane", "mod"],
+  "types": "./types/index.d.ts"
+}
